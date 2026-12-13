@@ -124,3 +124,4 @@ Recordings land in the folder set under **Output Settings > Record to disk**. Ch
 Telestream Wirecast is a commercial product of Telestream, LLC. Windows is a trademark of Microsoft Corporation. All product names and stream platforms mentioned are the property of their respective owners and are referenced only for identification.
 
 <!-- m:c02ebced77 -->
+
